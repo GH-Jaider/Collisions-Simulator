@@ -161,12 +161,11 @@ few firm commitments:
 
 - One monospace face for everything, the maths included. A terminal has no second font, and
   the even rhythm is most of what makes the look.
-- Every box is a one-pixel rule with its title cut into the top border, the way a
-  box-drawing character set renders `┌─ TITLE ─────┐`.
-- Square corners, flat fills, no shadows and no gradients. A cell either has a colour or it
-  does not, which is also why the bodies are flat discs with a bright rim rather than shaded
+- Every section is opened by a one-pixel rule with its title at the start of it, not boxed in.
+- Straight rules, flat fills and no shadows, which is also why the bodies are flat discs with a bright rim rather than shaded
   spheres.
-- Selection is inverse video, never a soft glow.
+- Only what is chosen or alive curves: a line goes around the selected body, a bead sits on the
+  open experiment. Never a soft glow.
 
 No ASCII art, though: the simulation is drawn with real geometry at full resolution. The
 aesthetic is the chrome, not the physics.

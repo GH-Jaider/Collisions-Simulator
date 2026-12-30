@@ -1,3 +1,4 @@
+import { dress } from "teletipo";
 import { Body } from "./physics/body";
 import { Vec2 } from "./physics/vec";
 import { World, defaultParameters } from "./physics/world";
@@ -260,6 +261,7 @@ class Application implements LabHost {
   }
 
   private syncTransport(): void {
+    this.playButton.parentElement!.dataset["live"] = String(!this.paused);
     this.playLabel.textContent = this.paused ? "play" : "pause";
     this.playGlyph.textContent = this.paused ? "▶" : "❚❚";
     this.statusState.textContent = this.paused ? "paused" : "running";
@@ -461,3 +463,6 @@ function query<T extends Element>(selector: string): T {
 }
 
 new Application();
+// The line, the bead and the strings: teletipo draws them from the state the
+// page already keeps in its attributes.
+dress();

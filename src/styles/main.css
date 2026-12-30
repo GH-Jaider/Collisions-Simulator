@@ -8,11 +8,10 @@
 
      · One monospace face for everything, including the maths. A terminal has
        no second font, and the even rhythm is most of what makes the look.
-     · Every box is drawn with a one-pixel rule and its title cut into the top
-       border, the way a box-drawing character set renders `┌─ TITLE ─────┐`.
-     · Square corners, flat fills, no shadows and no gradients. A cell either
-       has a colour or it does not.
-     · Selection is inverse video — the terminal idiom — never a soft glow.
+     · Every section is opened by a one-pixel rule with its title at the start
+       of it, not boxed in.
+     · Straight rules and flat fills. Only what is chosen or alive curves: a
+       line goes around it, or a bead sits on it — never a soft glow.
      · Saturated accents against near-black, used sparingly enough that each
        one still means something.
 
@@ -27,22 +26,22 @@
   /* App-domain canvas tokens for charm. The shared palette they sit on
      (--bg, the accents, --mono, the swatch previews) comes from
      teletipo/themes.css. */
-  --canvas-dot: #9aa0cd;
-  --canvas-line: #969fcd;
-  --canvas-tick: #7880a0;
+  --canvas-dot: #a89f97;
+  --canvas-line: #a0978f;
+  --canvas-tick: #857b74;
   --canvas-mark: #ffffff;
 
   /* Bodies, in the order labs hand them out. */
-  --body-1: #ff5fa2;
-  --body-2: #4fe3d2;
-  --body-3: #ffc861;
-  --body-4: #a98bff;
-  --body-5: #45dd8b;
-  --body-6: #6fa8ff;
-  --body-7: #ff9f5f;
-  --body-8: #cdfa54;
-  --body-star: #ffd873;
-  --body-cue: #f2f2f8;
+  --body-1: var(--pink);
+  --body-2: var(--cyan);
+  --body-3: var(--amber);
+  --body-4: var(--purple);
+  --body-5: var(--green);
+  --body-6: var(--blue);
+  --body-7: #e39a6c;
+  --body-8: var(--lime);
+  --body-star: #f0cd8c;
+  --body-cue: var(--text);
 
   --rail: 340px;
   --cell: 1.55;
@@ -170,12 +169,6 @@ body {
   color: var(--text);
 }
 
-.stage-title::before {
-  content: "▌";
-  color: var(--pink);
-  margin-right: 7px;
-}
-
 .stage-blurb {
   margin: 0;
   font-size: 12px;
@@ -206,10 +199,10 @@ body {
   min-height: 0;
   overflow-y: auto;
   overscroll-behavior: contain;
-  padding: 9px 14px 10px 4px;
+  padding: 9px 14px 10px 14px;
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 26px;
   scrollbar-width: thin;
   scrollbar-color: var(--line-bright) transparent;
 }

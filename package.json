@@ -19,6 +19,6 @@
     "vitest": "^2.1.0"
   },
   "dependencies": {
-    "teletipo": "github:GH-Jaider/teletipo#v0.1.0"
+    "teletipo": "github:GH-Jaider/teletipo#v0.2.0"
   }
 }
